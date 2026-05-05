@@ -1,1 +1,5 @@
 # pat2-subtask1
+Morse code is a telecommunications method which encodes text characters as standardized sequences of two different signal durations, called dots and dashes, or dits and dahs. It was named after Samuel Morse, one of several developers of the system. Morse's preliminary proposal for a telegraph code was replaced by an alphabet-based code developed by Alfred Vail, the engineer working with morse. Vail's version was used for commercial telegraphy in North America. Friedrich Gerke simplified Vail's code to produce the code adopted in Europe, and most of the alphabetic part of the (ITU) "Morse" is copied from Gerke's revision. Morse code uses shorts (dots/dits) and long (dashes/dahs) signals, along with timed silences, to encode letters, numbers, and punctuation into electrical pulses or light flashes. A dash is three times longer than a dot, with spaces separating letters and words, allowing operators to spell out messages via telegraph key, radio, or visual signals.
+Research Resources:
+https:/en.wikipedia.org
+EBSCO
